@@ -3,3 +3,7 @@ Hello Fruzsi vagyok, 11 éves és programozni tanulok, szeretném megvalósítan
 És nézzétek meg a blogom, ott vannak a bejegyzéseim!
 
 Fruzsi vagyok, puszi!
+
+
+
+<img width="1024" height="1536" alt="ChatGPT Image Sep 10, 2025, 07_55_45 PM" src="https://github.com/user-attachments/assets/4386c436-b7a8-45ef-b076-a391a9a42b4f" />
